@@ -11,7 +11,7 @@ All passive skills of all characters apply to the battle at all time, except whe
 
 Environment / Battleground may add special passive effect (forest environment may heal mushrooms at each turn, underground environment may lower lightning skills power, etc.)
 
-* Rounds and Turns
+# Rounds and Turns
 A classic battle lasts 1 round only. But special battles may extend to more than 1 round. 
 During a round, each character will use 2 active skills. 
 Each character has a "SPEED" attribute. Turn order is based on this attribute. 
@@ -37,4 +37,9 @@ What would happen :
 - **Regen party** Bob and John heal 2 HP. 
 - John launches Revive Ally. Nothing happened. 
 - Carrot is dead, it doesn't play anymore. 
+
+
+As this is a classic fight, it ends and winner is determined with very complex rules (compare (sum initial HP - sum final HP) of each party). 
+
+A special fight may lasts for more than one round, or lasts until death of all members of a party. 
 
